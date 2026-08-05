@@ -43,3 +43,8 @@ Placeholder screenshot:
 <br>
 <img width="320" height="97" alt="image" src="https://github.com/user-attachments/assets/f39839a0-6f46-41e5-9028-1c7f05c79473" />
 
+# Pengerjaan manual
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/8d86c47d-7889-4028-9668-efaa0e32472c" />
+<br>
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/4839777c-4592-42b6-bb9a-a69a74f06345" />
+
